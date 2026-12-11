@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:22:17.005Z",
+  "generated_at": "2026-12-11T06:23:58.529Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -565,6 +565,19 @@
       "last_pushed_at": "2026-12-11T06:22:14.806Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1284": {
+      "kind": "problem",
+      "id": "1284",
+      "title": "Tensor Puzzle: Flatten a Matrix by Indexing",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1284",
+      "path": "problems/1284-tensor-puzzle-flatten-a-matrix-by-indexing",
+      "first_solved_at": "2026-12-11T06:23:56.654Z",
+      "last_pushed_at": "2026-12-11T06:23:56.654Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
