@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:47:55.506Z",
+  "generated_at": "2026-12-11T06:55:11.599Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -643,6 +643,19 @@
       "last_pushed_at": "2026-12-11T06:47:54.077Z",
       "language": "python",
       "lines": 58
+    },
+    "problem:2878": {
+      "kind": "problem",
+      "id": "2878",
+      "title": "Transpose Before Reshape: Split Heads and Cut Patches Without Scrambling the Data",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/2878",
+      "path": "problems/2878-transpose-before-reshape-split-heads-and-cut-patches-without-scrambling-the-data",
+      "first_solved_at": "2026-12-11T06:55:09.726Z",
+      "last_pushed_at": "2026-12-11T06:55:09.726Z",
+      "language": "python",
+      "lines": 100
     }
   }
 }
