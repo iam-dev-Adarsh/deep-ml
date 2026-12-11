@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:02:11.699Z",
+  "generated_at": "2026-12-11T07:04:52.958Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -680,6 +680,17 @@
       "path": "math/0277-what-the-bias-term-buys-affine-maps-the-bias-gradient-and-when-it-is-redundant",
       "first_solved_at": "2026-12-11T07:02:10.006Z",
       "last_pushed_at": "2026-12-11T07:02:10.006Z"
+    },
+    "math:469": {
+      "kind": "math",
+      "id": "469",
+      "title": "XOR with Threshold Units, and Why Linear Layers Collapse",
+      "difficulty": "easy",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/469",
+      "path": "math/0469-xor-with-threshold-units-and-why-linear-layers-collapse",
+      "first_solved_at": "2026-12-11T07:04:51.716Z",
+      "last_pushed_at": "2026-12-11T07:04:51.716Z"
     }
   }
 }
