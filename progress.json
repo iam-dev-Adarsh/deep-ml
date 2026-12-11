@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:55:59.291Z",
+  "generated_at": "2026-12-11T05:57:53.506Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -487,6 +487,19 @@
       "last_pushed_at": "2026-12-11T05:55:57.999Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:1278": {
+      "kind": "problem",
+      "id": "1278",
+      "title": "Tensor Puzzle: Reverse a Vector",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1278",
+      "path": "problems/1278-tensor-puzzle-reverse-a-vector",
+      "first_solved_at": "2026-12-11T05:57:52.104Z",
+      "last_pushed_at": "2026-12-11T05:57:52.104Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
