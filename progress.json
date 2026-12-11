@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:23:58.529Z",
+  "generated_at": "2026-12-11T06:32:19.495Z",
   "items": {
     "problem:3": {
       "kind": "problem",
@@ -578,6 +578,19 @@
       "last_pushed_at": "2026-12-11T06:23:56.654Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:1285": {
+      "kind": "problem",
+      "id": "1285",
+      "title": "Tensor Puzzle: Linspace from Endpoints",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1285",
+      "path": "problems/1285-tensor-puzzle-linspace-from-endpoints",
+      "first_solved_at": "2026-12-11T06:32:17.330Z",
+      "last_pushed_at": "2026-12-11T06:32:17.330Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
